@@ -28,7 +28,15 @@ There are many degrees and kinds of wider and easier access to this literature. 
 
 
 Arxiv有什么
+由于各种历史原因，Arxiv上文献的主要研究领域还是数理哲学，包括数学/物理/计算机/统计/天文/定量生物/定量金融等领域。2016年的发表量统计可以参考下面这张图。
 
+https://arxiv.org/help/stats/2016_by_area/index 
+Left: number of new submissions/year as a function of calendar year for "hep" = High Energy Physics (hep-th+hep-ph+hep-lat+hep-ex), "cond-mat" = Condensed Matter Physics, "astro-ph" = Astrophysics, "math" = Mathematics (math+math-ph), "other physics" = physics+nucl+gr-qc+quant-ph+nlin, cs, stats, biology = q-bio, finance = q-fin.
+
+从图中，我们可以清楚的发现三个事情，1所有论文发表量都在时间轴上爆发式的增长，在下面这张历史发表总量图里面体现的尤为明显；2是数学一家独大，不管是在年度发表量还是历史发表总量上；3是计算机（cs）在历史发表总量只占了8.3%，然而2016年的提交量占了18.3%，真是长势喜人值得期待。
+
+那么，不是数理领域的咋办？
+很简单，就好像任何一个市场一样，arxiv火了之后大批人跟风，所以我们现在有了生物学版本arxiv https://www.biorxiv.org/，心理学版本arxiv https://psyarxiv.com/等等等等。当然，知识的沉淀往往需要时间，这些垂直领域的arxiv到目前为止还不非常成熟，所以我现在仍然建议大家直接Refer上文提到的Open Access列表里的机构去寻找想要的论文。
 
 
 论文怎么下手读
