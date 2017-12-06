@@ -16,6 +16,13 @@ arxiv设计的初衷是一群物理学家们想要交流自己将要发表的论
 然而，今天，当我们谈到arxiv，就不能不说Open Access【开放获取】。 
 我们都知道，以前看文章是要钱的，直到今天，看大部分的文章也是要钱的。
 比如，下图所示，看一篇Nature，要20美元，折合100多人民币。说贵不贵说便宜不便宜，在大部分有钱公司和牛逼学校买个site license是不成问题的，但是对那些有科研兴趣的个人或者是那些落后地区的学校，就很成问题了。
+就好像我们一直希望互联网拥有中立性(电信运营商、有线电视公司等互联网服务提供商应当平等地对待所有通过他们网络的流量，网络服务提供商有区别地对待不同的流量可能会使大公司能够限制消费者的自由）一样，我们并不希望因为钱的问题而阻挡了知识的传播。所以，我们有了布达佩斯宣言（http://www.budapestopenaccessinitiative.org/read): 
+There are many degrees and kinds of wider and easier access to this literature. By 'open access' to this literature, we mean its free availability on the public internet, permitting any users to read, download, copy, distribute, print, search, or link to the full texts of these articles, crawl them for indexing, pass them as data to software, or use them for any other lawful purpose, without financial, legal, or technical barriers other than those inseparable from gaining access to the internet itself. The only constraint on reproduction and distribution, and the only role for copyright in this domain, should be to give authors control over the integrity of their work and the right to be properly acknowledged and cited.
+作为开放获取的先驱者，我们要为arxiv鼓掌！
+为我们带来的好处就是，免费！免费！免费！
+基于我的个人访问经验，我司并没有买什么site license，所以大家如果找文章可以参考这个列表：https://en.wikipedia.org/wiki/List_of_open_access_journals
+实在找不到免费文章咋办？
+我个人一般会直接发邮件问作者要，顺便聊聊自己的研究领域和问题，成功率还是蛮高，还可能交到好朋友。
 
 说到Arxiv还有一样不能不说的是Latex，个人认为最美的文本编辑器（或者语言？），篇幅所限不再赘述，有空细聊。
 
